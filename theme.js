@@ -1,0 +1,32 @@
+export const colors = {
+  red: '#EE2B2B',
+  blue: '#1F4BA5',
+  dark: '#1D1D1D',
+  grey: '#7B7B7B',
+  lightGrey: '#F2F3F5',
+  imageGrey: '#E3E6EA',
+  border: '#E2E4E8',
+  white: '#FFFFFF',
+  background: '#FFFFFF',
+};
+
+export const typeColors = {
+  normal: '#9099A1',
+  fire: '#FF9D55',
+  water: '#5090D6',
+  electric: '#F4D23C',
+  grass: '#63BC5A',
+  ice: '#73CEC0',
+  fighting: '#CE4265',
+  poison: '#B567CE',
+  ground: '#D97845',
+  flying: '#89AAE3',
+  psychic: '#FA7179',
+  bug: '#91C12F',
+  rock: '#C7B78B',
+  ghost: '#5269AD',
+  dragon: '#0B6DC3',
+  dark: '#5A5465',
+  steel: '#5A8EA2',
+  fairy: '#EC8FE6',
+};
